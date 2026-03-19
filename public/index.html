@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Snake Game</title>
+  <title>Pac-Man</title>
   <link rel="stylesheet" href="game.css" />
 </head>
 <body>
   <div class="container">
-    <h1 class="title">SNAKE</h1>
+    <h1 class="title">PAC-MAN</h1>
 
     <div class="scoreboard">
       <div class="score-box">
@@ -19,13 +19,17 @@
         <span class="score-label">HIGH SCORE</span>
         <span class="score-value" id="highScore">0</span>
       </div>
+      <div class="score-box">
+        <span class="score-label">LIVES</span>
+        <span class="score-value" id="livesDisplay">3</span>
+      </div>
     </div>
 
     <div class="canvas-wrapper">
-      <canvas id="gameCanvas" width="600" height="600"></canvas>
+      <canvas id="gameCanvas" width="560" height="620"></canvas>
       <div id="overlay" class="overlay">
         <div class="overlay-content">
-          <div id="overlayTitle" class="overlay-title">SNAKE</div>
+          <div id="overlayTitle" class="overlay-title">PAC-MAN</div>
           <div id="overlayMessage" class="overlay-message">Use arrow keys or WASD to move</div>
           <div id="saveScoreSection" class="save-score-section hidden">
             <p class="save-label">Enter your name to save score:</p>
@@ -46,8 +50,7 @@
             <th>SCORE</th>
           </tr>
         </thead>
-        <tbody id="leaderboardBody">
-        </tbody>
+        <tbody id="leaderboardBody"></tbody>
       </table>
     </div>
   </div>
